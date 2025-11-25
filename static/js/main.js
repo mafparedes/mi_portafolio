@@ -7,13 +7,26 @@ $(document).ready(function(){
     });
 
     /* 2. EFECTO DE TEXTO ENCRIPTADO (BAFFLE) */
+
+    // --- NUEVO: EFECTO PARA EL NOMBRE ---
+    const nombre = baffle(".nombre span"); // Selecciona el texto dentro del div 'nombre'
+    nombre.set({
+        characters: '█▓▓ ░░>██ ▓█▓>▓ ▓<█ ░<▒░▓ █░<█ █▒> ▓░▓< ▒▓░░',
+        speed: 100 // Velocidad de cambio de letras
+    });
+    nombre.start();
+    nombre.reveal(2000); // Se revela a los 2 segundos (antes que la profesión)
+
+
+    // --- EFECTO PARA LA PROFESIÓN (El que ya tenías) ---
     const profesion = baffle(".profesion");
     profesion.set({
         characters: '█▓▓ ░░>██ ▓█▓>▓ ▓<█ ░<▒░▓ █░<█ █▒> ▓░▓< ▒▓░░',
         speed: 90
     });
     profesion.start();
-    profesion.reveal(3000);
+    profesion.reveal(3000); // Se revela a los 3 segundos
+
 
     /* 3. EFECTO DE ESCRITURA (T.JS) */
     $('#tagline').t({
