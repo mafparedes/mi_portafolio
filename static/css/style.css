@@ -1,6 +1,16 @@
 /* =========================================
    RESET Y ESTILOS GENERALES
    ========================================= */
+:root {
+    --color-primario: #b026ff; /* Morado Neón */
+    --color-secundario: #7b2cbf; /* Morado Oscuro */
+    --bg-body: #0a0a0a; /* Negro casi puro */
+    --bg-seccion: #121212; /* Negro suave */
+    --bg-tarjeta: #1e1e1e; /* Gris oscuro */
+    --texto-blanco: #ffffff;
+    --texto-gris: #cccccc;
+}
+
 html {
     box-sizing: border-box;
     scroll-behavior: smooth;
@@ -10,24 +20,28 @@ html {
     box-sizing: inherit;
 }
 
+/* Scrollbar personalizada estilo Neón */
 ::-webkit-scrollbar {
     width: 10px;
+    background-color: #1a1a1a;
 }
 
 ::-webkit-scrollbar-track {
-    background-color: white;
+    background-color: #000;
 }
 
 ::-webkit-scrollbar-thumb {
-    background-color: #E80000; /* Rojo */
+    background: linear-gradient(to bottom, var(--color-secundario), var(--color-primario));
     border-radius: 5px;
+    border: 2px solid #000;
 }
 
 body {
     font-family: "Oswald", sans-serif;
-    /* Ruta corregida para estar dentro de static/css/ */
-    background: url("../img/prism1.png") repeat fixed, #1a1a1a; 
-    color: #ffffff;
+    background-color: var(--bg-body);
+    /* Si tienes la imagen prism1, asegúrate que sea oscura o usa un overlay */
+    background: url("../img/prism1.png") repeat fixed, var(--bg-body); 
+    color: var(--texto-blanco);
     margin: 0;
 }
 
@@ -54,13 +68,14 @@ h1, h2, h3, h4, h5, h6, p {
     font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 2px;
-    color: #000;
+    color: var(--texto-blanco); /* Cambio a blanco para fondo oscuro */
+    text-shadow: 0 0 10px rgba(176, 38, 255, 0.5); /* Brillo morado */
 }
 
 /* Botón ir arriba */
 .boton-arriba {
     padding: 1rem;
-    background: rgba(232, 0, 0, 0.8);
+    background: var(--color-secundario);
     border-radius: 50%;
     font-size: 1rem;
     color: #fff;
@@ -70,11 +85,13 @@ h1, h2, h3, h4, h5, h6, p {
     right: 1.25rem;
     z-index: 99;
     transition: 0.3s;
+    box-shadow: 0 0 15px rgba(176, 38, 255, 0.6);
 }
 
 .boton-arriba:hover {
-    background: #ff0000;
+    background: var(--color-primario);
     transform: scale(1.1);
+    box-shadow: 0 0 25px var(--color-primario);
 }
 
 /* =========================================
@@ -82,14 +99,15 @@ h1, h2, h3, h4, h5, h6, p {
    ========================================= */
 .menu {
     padding: 0.5rem 2rem;
-    background: rgba(0, 0, 0, 0.9);
-    border-bottom: 2px solid #E80000;
+    background: rgba(10, 10, 10, 0.95); /* Más oscuro */
+    border-bottom: 2px solid var(--color-primario);
     position: sticky;
     z-index: 100;
     top: 0;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    box-shadow: 0 4px 20px rgba(176, 38, 255, 0.2);
 }
 
 .menu .foto img {
@@ -97,7 +115,12 @@ h1, h2, h3, h4, h5, h6, p {
     height: 3rem;
     border-radius: 50%;
     object-fit: cover;
-    border: 2px solid #E80000;
+    border: 2px solid var(--color-primario);
+    transition: 0.3s;
+}
+
+.menu .foto img:hover {
+    box-shadow: 0 0 15px var(--color-primario);
 }
 
 .menu .contenedor-menu {
@@ -107,16 +130,17 @@ h1, h2, h3, h4, h5, h6, p {
 
 .menu .contenedor-menu a {
     text-decoration: none;
-    color: #ffffff;
+    color: var(--texto-blanco);
     font-size: 1rem;
     text-transform: uppercase;
-    transition: color 0.3s;
+    transition: color 0.3s, text-shadow 0.3s;
     font-weight: 400;
     letter-spacing: 1px;
 }
 
 .menu .contenedor-menu a:hover {
-    color: #E80000;
+    color: var(--color-primario);
+    text-shadow: 0 0 8px var(--color-primario);
 }
 
 /* =========================================
@@ -128,10 +152,11 @@ h1, h2, h3, h4, h5, h6, p {
     display: flex;
     justify-content: center;
     align-items: center;
-    /* Ruta corregida */
-    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('../img/bg-header.jpg');
+    /* Gradiente morado oscuro sobre la imagen */
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(45, 0, 60, 0.6)), url('../img/bg-header.jpg');
     background-size: cover;
     background-position: center;
+    background-attachment: fixed;
 }
 
 .header .contenedor-header {
@@ -143,12 +168,12 @@ h1, h2, h3, h4, h5, h6, p {
 }
 
 .header .contenedor-header .nombre {
-    font-size: 3rem;
+    font-size: 4rem; /* Un poco más grande */
     letter-spacing: 0.2rem;
     font-family: "Indie Flower", sans-serif;
     font-weight: bold;
-    color: #E80000;
-    text-shadow: 2px 2px 4px #000;
+    color: var(--color-primario);
+    text-shadow: 3px 3px 0px #000, 0 0 20px var(--color-secundario);
 }
 
 .header .contenedor-header .nombre .fade-in {
@@ -160,7 +185,7 @@ h1, h2, h3, h4, h5, h6, p {
     letter-spacing: 0.1rem;
     font-size: 1.5rem;
     margin-top: 1rem;
-    color: #fff;
+    color: #e0e0e0;
 }
 
 @keyframes fadeIn {
@@ -173,27 +198,29 @@ h1, h2, h3, h4, h5, h6, p {
    ========================================= */
 .main .sobre-mi {
     padding: 5rem 0;
-    background: #ffffff;
-    color: #000000;
+    background: var(--bg-seccion); /* Fondo oscuro */
+    color: var(--texto-blanco);
 }
 
 .main .sobre-mi .contenedor-sobre-mi .texto {
-    padding: 2rem;
-    background: #1a1a1a;
-    color: #e0e0e0;
+    padding: 2.5rem;
+    background: var(--bg-tarjeta);
+    color: var(--texto-gris);
     font-family: monospace, Arial;
     width: 90%;
     max-width: 800px;
     margin: 0 auto;
     border-radius: 10px;
-    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
-    border-left: 5px solid #E80000;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    border-left: 5px solid var(--color-primario);
+    border-right: 1px solid rgba(176, 38, 255, 0.1);
 }
 
 .main .sobre-mi .contenedor-sobre-mi .texto .direccion {
-    color: #E80000;
+    color: var(--color-primario);
     font-weight: bold;
     margin-bottom: 1.5rem;
+    font-size: 1.1rem;
 }
 
 .main .sobre-mi .contenedor-sobre-mi .texto .descripcion {
@@ -204,6 +231,7 @@ h1, h2, h3, h4, h5, h6, p {
 .main .sobre-mi .contenedor-sobre-mi .texto strong {
     color: #fff;
     font-weight: bold;
+    text-shadow: 0 0 5px rgba(255,255,255,0.3);
 }
 
 /* =========================================
@@ -211,8 +239,8 @@ h1, h2, h3, h4, h5, h6, p {
    ========================================= */
 .main .proyectos {
     padding: 5rem 0;
-    background: #f4f4f4;
-    color: #000;
+    background: #000000; /* Fondo negro puro para contraste */
+    color: var(--texto-blanco);
 }
 
 .main .proyectos .contenedor-proyectos {
@@ -223,11 +251,12 @@ h1, h2, h3, h4, h5, h6, p {
 }
 
 .main .proyectos .contenedor-proyectos .proyecto {
-    background: #ffffff;
+    background: var(--bg-tarjeta);
+    border: 1px solid #333;
     border-radius: 8px;
     overflow: hidden;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-    transition: transform 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
     height: 100%;
     display: flex;
     flex-direction: column;
@@ -235,7 +264,8 @@ h1, h2, h3, h4, h5, h6, p {
 
 .main .proyectos .contenedor-proyectos .proyecto:hover {
     transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    box-shadow: 0 10px 25px rgba(176, 38, 255, 0.15); /* Sombra morada suave */
+    border-color: var(--color-secundario);
 }
 
 .main .proyectos .contenedor-proyectos .proyecto .foto {
@@ -264,12 +294,12 @@ h1, h2, h3, h4, h5, h6, p {
 .main .proyectos .contenedor-proyectos .proyecto .info h4 {
     font-size: 1.5rem;
     margin-bottom: 0.5rem;
-    color: #333;
+    color: var(--texto-blanco);
 }
 
 .main .proyectos .contenedor-proyectos .proyecto .info .descripcion-proyecto {
     font-size: 0.95rem;
-    color: #666;
+    color: var(--texto-gris);
     margin-bottom: 1.5rem;
     line-height: 1.4;
     font-family: sans-serif;
@@ -279,32 +309,32 @@ h1, h2, h3, h4, h5, h6, p {
 .main .proyectos .contenedor-proyectos .proyecto .info h5 {
     font-size: 1rem;
     margin-bottom: 0.5rem;
-    color: #000;
+    color: var(--color-primario);
     font-weight: bold;
 }
 
-/* Colores de Tecnologías */
+/* Colores de Tecnologías (Ajustados para fondo oscuro) */
 .main .proyectos .proyecto .info p span {
     font-weight: bold;
     margin-right: 5px;
 }
 
-.python { color: #3776AB; }
-.django { color: #092E20; }
-.mysql { color: #4479A1; }
-.docker { color: #2496ED; }
-.html { color: #E34F26; }
-.css { color: #1572B6; }
-.javascript { color: #F7DF1E; text-shadow: 0px 0px 1px #000; }
-.bootstrap { color: #7952B3; }
+.python { color: #5c9dd5; }
+.django { color: #2ba168; }
+.mysql { color: #5faad6; }
+.docker { color: #4daafc; }
+.html { color: #ff7b5a; }
+.css { color: #4daafc; }
+.javascript { color: #f7df1e; text-shadow: none; }
+.bootstrap { color: #ad82e6; }
 
 /* =========================================
    SECCIÓN: HABILIDADES
    ========================================= */
 .main .conocimientos {
     padding: 5rem 0;
-    background: #ffffff;
-    color: #000;
+    background: var(--bg-seccion);
+    color: var(--texto-blanco);
 }
 
 .main .conocimientos .contenedor .contenedor-conocimientos {
@@ -319,10 +349,11 @@ h1, h2, h3, h4, h5, h6, p {
     max-width: 300px;
     height: 400px;
     margin: 0 auto;
-    background: #262626;
+    background: #000;
     overflow: hidden;
     border-radius: 10px;
-    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    border: 1px solid #333;
 }
 
 .main .conocimientos .tarjeta input,
@@ -344,12 +375,13 @@ h1, h2, h3, h4, h5, h6, p {
 .main .conocimientos .tarjeta .cambio {
     pointer-events: none;
     border-radius: 50%;
-    color: #000;
-    background: #fff;
+    color: #fff;
+    background: var(--color-secundario); /* Botón morado */
     text-align: center;
     line-height: 50px;
     font-size: 30px;
     transition: 0.5s;
+    box-shadow: 0 0 10px var(--color-secundario);
 }
 
 .main .conocimientos .tarjeta input:checked ~ .black {
@@ -357,8 +389,9 @@ h1, h2, h3, h4, h5, h6, p {
     transform: rotate(-225deg);
 }
 
+/* Aquí cambiamos la clase .red (aunque se llame red en HTML) para que sea morada */
 .main .conocimientos .tarjeta input:checked ~ .red {
-    box-shadow: 0 0 0 500px #770000;
+    box-shadow: 0 0 0 500px var(--color-secundario); /* Fondo morado al abrir */
     transform: rotate(225deg);
 }
 
@@ -371,12 +404,13 @@ h1, h2, h3, h4, h5, h6, p {
     display: flex;
     justify-content: center;
     align-items: center;
-    background: #fff;
+    background: #1a1a1a; /* Fondo oscuro para la imagen */
 }
 
 .main .conocimientos .tarjeta .img img {
     width: 60%;
     transition: 0.5s;
+    filter: drop-shadow(0 0 5px rgba(255,255,255,0.2));
 }
 
 .main .conocimientos .tarjeta .detalles {
@@ -405,10 +439,11 @@ h1, h2, h3, h4, h5, h6, p {
     color: #fff;
     margin-bottom: 1rem;
     font-size: 1.5rem;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.5);
 }
 
 .main .conocimientos .tarjeta .detalles p {
-    color: #e0e0e0;
+    color: #f0f0f0;
     text-align: center;
     line-height: 1.5;
     font-family: sans-serif;
@@ -418,10 +453,10 @@ h1, h2, h3, h4, h5, h6, p {
    FOOTER
    ========================================= */
 .footer {
-    background: #f9f9f9;
-    color: #000;
+    background: #050505;
+    color: #fff;
     padding: 3rem 0 1rem 0;
-    border-top: 1px solid #ddd;
+    border-top: 1px solid #333;
 }
 
 .footer .contenedor .redes-sociales {
@@ -433,30 +468,35 @@ h1, h2, h3, h4, h5, h6, p {
 .footer .contenedor .redes-sociales .social {
     width: 60px;
     height: 60px;
-    background: #333;
+    background: #1a1a1a;
     border-radius: 50%;
     display: flex;
     justify-content: center;
     align-items: center;
-    color: #fff;
+    color: var(--color-primario);
     font-size: 30px;
     transition: all 0.3s ease;
     text-decoration: none;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    border: 1px solid #333;
 }
 
 .footer .contenedor .redes-sociales .social:hover {
     transform: scale(1.1) rotate(360deg);
-    background: #cc31c4;
+    background: var(--color-primario);
+    color: #fff;
+    box-shadow: 0 0 20px var(--color-primario);
+    border-color: var(--color-primario);
 }
 
 .footer p.autor {
-    background: #333;
-    color: #fff;
+    background: #000;
+    color: #888;
     padding: 1rem 0;
     text-align: center;
     font-size: 0.9rem;
     letter-spacing: 1px;
+    border-top: 1px solid #222;
 }
 
 /* =========================================
