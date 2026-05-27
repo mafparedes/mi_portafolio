@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang="es">
+<!--<![endif]-->
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portafolio de Miguel Ángel, estudiante del I.E.S.T.P Jose Maria Arguedas y Desarrollador Web.">
+    <meta name="keywords" content="desarrollador web, django, python, canchasgo, arkit system, puquio">
+    <meta name="author" content="Miguel Ángel">
+
+    <title>Miguel Ángel Paredes Flores| Desarrollador Web Junior</title>
+
+    <!-- ESTILOS EXTERNOS (CDNs) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" />
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.1/css/all.css">
+    <link href="https://fonts.googleapis.com/css?family=Indie+Flower&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Oswald:300,400,500,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <!-- TUS ESTILOS LOCALES (En carpeta static) -->
+    <link rel="stylesheet" href="static/css/lightbox.min.css">
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+
+<body>
+    <!--[if lt IE 7]>
+            <p class="browsehappy">Estás usando un navegador <strong>obsoleto</strong>. Por favor <a href="#">actualiza tu navegador</a> para mejorar tu experiencia.</p>
+        <![endif]-->
+
+    <nav class="menu">
+        <div class="foto">
+            <!-- Asegúrate de tener static/img/foto.jpg -->
+            <p><img src="static/img/foto.jpg" alt="Miguel Ángel" class="foto"></p>
+        </div>
+        <div class="contenedor contenedor-menu">
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#conocimientos">Habilidades</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+    </nav>
+    
+    <header class="header">
+        <div class="contenedor contenedor-header">
+            <div class="nombre">
+                <span class="fade-in">Miguel Ángel Paredes Flores</span>
+            </div>
+            <!-- La clase 'profesion' será animada por baffle.js -->
+            <h2 class="profesion">Desarrollador Web Full Stack Junior</h2>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="sobre-mi">
+            <div class="contenedor contenedor-sobre-mi">
+                <h2 class="titulo" id="sobre-mi">Sobre mí</h2>
+                <div class="texto">
+                    <p class="direccion"><span class="dir">C: portafolio/miguel-angel</span></p>
+                    <p class="descripcion">
+                        $
+                        <span id="tagline">
+                            Hola, bienvenido: <br><br>
+
+                            Soy Miguel Ángel, estudiante de la carrera de Computación e Informática en el 
+                            <strong>Instituto Tecnológico Jose Maria Arguedas – Puquio</strong>. <br><br>
+                            
+                            Actualmente estoy descubriendo el mundo del desarrollo web. Mi enfoque es aprender haciendo: 
+                            gracias a la creación de <strong>CanchasGo</strong> y <strong>Arkit System</strong>, he podido experimentar 
+                            de primera mano cómo conectar una base de datos con una interfaz amigable. <br><br>
+
+                            Soy un desarrollador Junior apasionado por entender la lógica detrás de Python y Django. 
+                            Busco mi primera oportunidad profesional para aportar mi energía, seguir aprendiendo de mis compañeros 
+                            y perfeccionar el uso de tecnologías como Linux y Docker.
+                            <br><br>
+                            <del></del></span><del id="pow-trigger"></del>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN DE PROYECTOS -->
+        <section class="proyectos">
+            <h2 class="titulo" id="proyectos">Proyectos Destacados</h2>
+            <div class="contenedor contenedor-proyectos">
+                
+                <!-- PROYECTO 1: CANCHASGO -->
+                <div class="proyecto">
+                    <div class="foto">
+                        <a href="https://github.com/mafparedes/canchasgo_projectmi" target="_blank">
+                            <img src="static/img/proyectos/canchasgo.jpg" alt="CanchasGo Project">
+                        </a>
+                    </div>
+                    <div class="info">
+                        <h4>CanchasGo</h4>
+                        <p class="descripcion-proyecto">
+                            Plataforma web integral para la gestión y reserva de espacios deportivos. Permite a los usuarios verificar disponibilidad en tiempo real y a los administradores gestionar horarios y tarifas.
+                        </p>
+                        <h5>Tecnologías:</h5>
+                        <p>
+                            <span class="python">Django</span> - 
+                            <span class="mysql">MySQL</span> - 
+                            <span class="html">HTML/CSS</span> - 
+                            <span class="javascript">JS</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- PROYECTO 2: ARKIT SYSTEM -->
+                <div class="proyecto">
+                    <div class="foto">
+                        <a href="https://github.com/mafparedes/InventarioPOS" target="_blank">
+                            <img src="static/img/proyectos/arkit.jpg" alt="Arkit System POS">
+                        </a>
+                    </div>
+                    <div class="info">
+                        <h4>Arkit System (POS)</h4>
+                        <p class="descripcion-proyecto">
+                            Sistema de Punto de Venta (Point of Sale) robusto diseñado para el control de inventarios, facturación y reportes de ventas. Optimizado para el manejo eficiente de datos transaccionales.
+                        </p>
+                        <h5>Tecnologías:</h5>
+                        <p>
+                            <span class="python">Python</span> - 
+                            <span class="docker">Docker</span> - 
+                            <span class="mysql">MySQL</span> 
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <div class="conocimientos">
+            <h2 class="titulo" id="conocimientos">Habilidades tecnológicas</h2>
+            <div class="contenedor">
+                <div class="contenedor-conocimientos">
+                    
+                    <!-- HTML -->
+                    <div class="tarjeta">
+                        <input type="checkbox" name="">
+                        <div class="cambio red">+</div>
+                        <div class="img">
+                            <img src="static/img/habilidades/html.jpg" alt="HTML">
+                        </div>
+                        <div class="detalles">
+                            <h3>HTML </h3>
+                            <p>Utilizado para estructurar semánticamente las plantillas (Templates) en Django, asegurando que sistemas como <strong>CanchasGo</strong> sean accesibles y organizados.</p>
+                        </div>
+                    </div>
+
+                    <!-- CSS -->
+                    <div class="tarjeta">
+                        <input type="checkbox" name="">
+                        <div class="cambio black">+</div>
+                        <div class="img">
+                            <img src="static/img/habilidades/css.jpg" alt="CSS">
+                        </div>
+                        <div class="detalles">
+                            <h3>CSS</h3>
+                            <p>Implementado para el diseño responsivo de los paneles administrativos en <strong>Arkit System</strong>, garantizando una buena experiencia visual en diferentes dispositivos.</p>
+                        </div>
+                    </div>
+
+                    <!-- JS -->
+                    <div class="tarjeta">
+                        <input type="checkbox" name="">
+                        <div class="cambio red">+</div>
+                        <div class="img">
+                            <img src="static/img/habilidades/js.jpg" alt="JS">
+                        </div>
+                        <div class="detalles">
+                            <h3>JavaScript</h3>
+                            <p>Aplicado para la interactividad del lado del cliente, como validaciones de formularios en tiempo real y modales dinámicos en el sistema de reservas.</p>
+                        </div>
+                    </div>
+
+                    <!-- PYTHON & DJANGO -->
+                    <div class="tarjeta">
+                        <input type="checkbox" name="">
+                        <div class="cambio black">+</div>
+                        <div class="img">
+                            <img src="static/img/habilidades/python.png" alt="Python" onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg'">
+                        </div>
+                        <div class="detalles">
+                            <h3>Python & Django</h3>
+                            <p>El núcleo de mis desarrollos. Uso Django para la lógica de negocio (Vistas, Modelos, ORM) tanto en el sistema de reservas como en el control de inventarios POS.</p>
+                        </div>
+                    </div>
+
+                    <!-- MYSQL -->
+                    <div class="tarjeta">
+                        <input type="checkbox" name="">
+                        <div class="cambio red">+</div>
+                        <div class="img">
+                            <img src="static/img/habilidades/mysql.png" alt="MySQL" onerror="this.src='https://labs.mysql.com/common/logos/mysql-logo.svg'">
+                        </div>
+                        <div class="detalles">
+                            <h3>MySQL</h3>
+                            <p>Gestión de bases de datos relacionales complejas. Diseño de tablas normalizadas para manejar transacciones de ventas y horarios de reservas eficientemente.</p>
+                        </div>
+                    </div>
+
+                    <!-- DOCKER -->
+                    <div class="tarjeta">
+                        <input type="checkbox" name="">
+                        <div class="cambio black">+</div>
+                        <div class="img">
+                            <img src="static/img/habilidades/docker.png" alt="Docker" onerror="this.src='https://www.docker.com/wp-content/uploads/2022/03/vertical-logo-monochromatic.png'">
+                        </div>
+                        <div class="detalles">
+                            <h3>Docker</h3>
+                            <p>Implementación de contenedores para aislar los entornos de desarrollo de <strong>Arkit System</strong>, facilitando el despliegue y evitando conflictos de dependencias.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <div class="contenedor">
+            <div class="redes-sociales" id="contacto">
+                <!-- SOLO GITHUB -->
+                <a href="https://github.com/mafparedes" target="_blank" class="social github" title="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+            </div>
+        </div>
+        <p class="autor">Miguel Ángel - 2025</p>
+        <span><i class="boton-arriba fa fa-chevron-up" id="boton-arriba" aria-hidden="true"></i></span>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/baffle@0.3.6/dist/baffle.min.js"></script>
+    
+    <!-- TUS SCRIPTS LOCALES (En carpeta static) -->
+    <script src="static/js/lightbox-plus-jquery.min.js"></script>
+    <script src="static/js/t.min.js"></script>
+    <script src="static/js/main.js"></script>
+</body>
+</html>
