@@ -1,4 +1,4 @@
-$(document).ready(function(){
+$(document).ready(function() {
 
     /* 1. INICIALIZAR ANIMACIONES (AOS) */
     AOS.init({
@@ -7,63 +7,66 @@ $(document).ready(function(){
     });
 
     /* 2. EFECTO DE TEXTO ENCRIPTADO (BAFFLE) */
+    const caracteresBaffle = '█▓▓ ░░>██ ▓█▓>▓ ▓<█ ░<▒░▓ █░<█ █▒> ▓░▓< ▒▓░░';
 
-    // --- NUEVO: EFECTO PARA EL NOMBRE ---
-    const nombre = baffle(".nombre span"); // Selecciona el texto dentro del div 'nombre'
-    nombre.set({
-        characters: '█▓▓ ░░>██ ▓█▓>▓ ▓<█ ░<▒░▓ █░<█ █▒> ▓░▓< ▒▓░░',
-        speed: 100 // Velocidad de cambio de letras
-    });
-    nombre.start();
-    nombre.reveal(2000); // Se revela a los 2 segundos (antes que la profesión)
+    // Animación para el Nombre
+    baffle(".nombre span")
+        .set({ characters: caracteresBaffle, speed: 100 })
+        .start()
+        .reveal(2000);
 
+    // Animación para la Profesión
+    baffle(".profesion")
+        .set({ characters: caracteresBaffle, speed: 90 })
+        .start()
+        .reveal(3000);
 
-    // --- EFECTO PARA LA PROFESIÓN (El que ya tenías) ---
-    const profesion = baffle(".profesion");
-    profesion.set({
-        characters: '█▓▓ ░░>██ ▓█▓>▓ ▓<█ ░<▒░▓ █░<█ █▒> ▓░▓< ▒▓░░',
-        speed: 90
-    });
-    profesion.start();
-    profesion.reveal(3000); // Se revela a los 3 segundos
-
-
-    /* 3. EFECTO DE ESCRITURA (T.JS) */
+    /* 3. EFECTO DE ESCRITURA ACELERADO (T.JS) */
     $('#tagline').t({
+        speed: 20, // Define la velocidad en milisegundos por carácter (menor valor = más rápido)
         beep: false,
         caret: '<span style="color:#E80000;">|</span>', 
-        typing: function(elm, chr){
-            if(chr.match(/\-trigger/))
+        typing: function(elm, chr) {
+            if (chr.match(/\-trigger/)) {
                 $('#pow-txt').show().delay(500).fadeOut(0);
+            }
         }
     });
 
-    /* 4. BOTÓN IR ARRIBA */
-    $('#boton-arriba').hide();
+    /* 4. BOTÓN IR ARRIBA y CONTROL DE SCROLL */
+    const $btnArriba = $('#boton-arriba');
+    $btnArriba.hide();
 
-    $(window).scroll(function(){
-        if( $(this).scrollTop() > 200 ){
-            $('#boton-arriba').fadeIn(300);
+    $(window).scroll(function() {
+        if ($(this).scrollTop() > 200) {
+            $btnArriba.fadeIn(300);
         } else {
-            $('#boton-arriba').fadeOut(300);
+            $btnArriba.fadeOut(300);
         }
     });
 
-    $('#boton-arriba').click(function(){
-        $('body, html').animate({
-            scrollTop: '0px'
-        }, 500);
+    $btnArriba.click(function() {
+        $('body, html').animate({ scrollTop: '0px' }, 500);
         return false;
     });
 
     /* 5. NAVEGACIÓN SUAVE */
     $('a[href^="#"]').on('click', function(event) {
-        var target = $(this.getAttribute('href'));
-        if( target.length ) {
+        const target = $(this.getAttribute('href'));
+        if (target.length) {
             event.preventDefault();
             $('html, body').stop().animate({
                 scrollTop: target.offset().top - 80 
             }, 800);
         }
     });
+
+    /* 6. LIMPIEZA AUTOMÁTICA DEL FORMULARIO */
+    $('.formulario-contacto').on('submit', function() {
+        const formulario = this;
+        setTimeout(function() {
+            formulario.reset();
+        }, 100);
+    });
+
 });

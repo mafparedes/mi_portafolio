@@ -1,12 +1,12 @@
 /* =========================================
-   RESET Y ESTILOS GENERALES
+   1. VARIABLES Y RESET GENERAL
    ========================================= */
 :root {
-    --color-primario: #b026ff; /* Morado Neón */
-    --color-secundario: #7b2cbf; /* Morado Oscuro */
-    --bg-body: #0a0a0a; /* Negro casi puro */
-    --bg-seccion: #121212; /* Negro suave */
-    --bg-tarjeta: #1e1e1e; /* Gris oscuro */
+    --color-primario: #b026ff;    /* Morado Neón */
+    --color-secundario: #7b2cbf;  /* Morado Oscuro */
+    --bg-body: #0a0a0a;           /* Negro casi puro */
+    --bg-seccion: #121212;        /* Negro suave */
+    --bg-tarjeta: #1e1e1e;        /* Gris oscuro */
     --texto-blanco: #ffffff;
     --texto-gris: #cccccc;
 }
@@ -20,7 +20,7 @@ html {
     box-sizing: inherit;
 }
 
-/* Scrollbar personalizada estilo Neón */
+/* Scrollbar estilo Neón */
 ::-webkit-scrollbar {
     width: 10px;
     background-color: #1a1a1a;
@@ -38,9 +38,7 @@ html {
 
 body {
     font-family: "Oswald", sans-serif;
-    background-color: var(--bg-body);
-    /* Si tienes la imagen prism1, asegúrate que sea oscura o usa un overlay */
-    background: url("../img/prism1.png") repeat fixed, var(--bg-body); 
+    background: url("../img/prism1.png") repeat fixed, var(--bg-body);
     color: var(--texto-blanco);
     margin: 0;
 }
@@ -68,11 +66,11 @@ h1, h2, h3, h4, h5, h6, p {
     font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 2px;
-    color: var(--texto-blanco); /* Cambio a blanco para fondo oscuro */
-    text-shadow: 0 0 10px rgba(176, 38, 255, 0.5); /* Brillo morado */
+    color: var(--texto-blanco);
+    text-shadow: 0 0 10px rgba(176, 38, 255, 0.5);
 }
 
-/* Botón ir arriba */
+/* Botón flotante para volver arriba */
 .boton-arriba {
     padding: 1rem;
     background: var(--color-secundario);
@@ -95,11 +93,11 @@ h1, h2, h3, h4, h5, h6, p {
 }
 
 /* =========================================
-   MENÚ DE NAVEGACIÓN
+   2. MENÚ DE NAVEGACIÓN Y HEADER
    ========================================= */
 .menu {
     padding: 0.5rem 2rem;
-    background: rgba(10, 10, 10, 0.95); /* Más oscuro */
+    background: rgba(10, 10, 10, 0.95);
     border-bottom: 2px solid var(--color-primario);
     position: sticky;
     z-index: 100;
@@ -110,16 +108,16 @@ h1, h2, h3, h4, h5, h6, p {
     box-shadow: 0 4px 20px rgba(176, 38, 255, 0.2);
 }
 
-.menu .foto img {
-    width: 3rem;
-    height: 3rem;
-    border-radius: 50%;
+.menu .foto img.foto-perfil-cuadrada {
+    width: 3.2rem;
+    height: 3.2rem;
+    border-radius: 8px;
     object-fit: cover;
     border: 2px solid var(--color-primario);
     transition: 0.3s;
 }
 
-.menu .foto img:hover {
+.menu .foto img.foto-perfil-cuadrada:hover {
     box-shadow: 0 0 15px var(--color-primario);
 }
 
@@ -143,17 +141,13 @@ h1, h2, h3, h4, h5, h6, p {
     text-shadow: 0 0 8px var(--color-primario);
 }
 
-/* =========================================
-   HEADER (PORTADA)
-   ========================================= */
 .header {
     height: 100vh;
     width: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
-    /* Gradiente morado oscuro sobre la imagen */
-    background: linear-gradient(rgba(0,0,0,0.8), rgba(45, 0, 60, 0.6)), url('../img/bg-header.jpg');
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(45, 0, 60, 0.6)), url('../img/bg.jpg');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -168,7 +162,7 @@ h1, h2, h3, h4, h5, h6, p {
 }
 
 .header .contenedor-header .nombre {
-    font-size: 4rem; /* Un poco más grande */
+    font-size: 4rem;
     letter-spacing: 0.2rem;
     font-family: "Indie Flower", sans-serif;
     font-weight: bold;
@@ -194,11 +188,11 @@ h1, h2, h3, h4, h5, h6, p {
 }
 
 /* =========================================
-   SECCIÓN: SOBRE MÍ
+   3. SECCIÓN: SOBRE MÍ
    ========================================= */
 .main .sobre-mi {
     padding: 5rem 0;
-    background: var(--bg-seccion); /* Fondo oscuro */
+    background: var(--bg-seccion);
     color: var(--texto-blanco);
 }
 
@@ -208,7 +202,7 @@ h1, h2, h3, h4, h5, h6, p {
     color: var(--texto-gris);
     font-family: monospace, Arial;
     width: 90%;
-    max-width: 800px;
+    max-width: 850px;
     margin: 0 auto;
     border-radius: 10px;
     box-shadow: 0 10px 30px rgba(0,0,0,0.5);
@@ -235,11 +229,11 @@ h1, h2, h3, h4, h5, h6, p {
 }
 
 /* =========================================
-   SECCIÓN: PROYECTOS
+   4. SECCIÓN: PROYECTOS
    ========================================= */
 .main .proyectos {
     padding: 5rem 0;
-    background: #000000; /* Fondo negro puro para contraste */
+    background: #000000;
     color: var(--texto-blanco);
 }
 
@@ -264,7 +258,7 @@ h1, h2, h3, h4, h5, h6, p {
 
 .main .proyectos .contenedor-proyectos .proyecto:hover {
     transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(176, 38, 255, 0.15); /* Sombra morada suave */
+    box-shadow: 0 10px 25px rgba(176, 38, 255, 0.15);
     border-color: var(--color-secundario);
 }
 
@@ -313,7 +307,6 @@ h1, h2, h3, h4, h5, h6, p {
     font-weight: bold;
 }
 
-/* Colores de Tecnologías (Ajustados para fondo oscuro) */
 .main .proyectos .proyecto .info p span {
     font-weight: bold;
     margin-right: 5px;
@@ -325,25 +318,30 @@ h1, h2, h3, h4, h5, h6, p {
 .docker { color: #4daafc; }
 .html { color: #ff7b5a; }
 .css { color: #4daafc; }
-.javascript { color: #f7df1e; text-shadow: none; }
-.bootstrap { color: #ad82e6; }
+.javascript { color: #f7df1e; }
 
 /* =========================================
-   SECCIÓN: HABILIDADES
+   5. HABILIDADES Y HOBBIES (CARTILLAS INTERACTIVAS CORREGIDAS)
    ========================================= */
-.main .conocimientos {
+.main .conocimientos,
+.main .hobbies {
     padding: 5rem 0;
     background: var(--bg-seccion);
     color: var(--texto-blanco);
 }
 
-.main .conocimientos .contenedor .contenedor-conocimientos {
+.main .hobbies {
+    background: #0d0d0d;
+}
+
+.main .conocimientos .contenedor-conocimientos,
+.main .hobbies .contenedor-conocimientos {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 2rem;
 }
 
-.main .conocimientos .tarjeta {
+.tarjeta {
     position: relative;
     width: 100%;
     max-width: 300px;
@@ -356,8 +354,21 @@ h1, h2, h3, h4, h5, h6, p {
     border: 1px solid #333;
 }
 
-.main .conocimientos .tarjeta input,
-.main .conocimientos .tarjeta .cambio {
+/* El input (checkbox invisible) se mantiene con z-index alto para recibir el clic de cierre */
+.tarjeta input {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    bottom: 20px;
+    right: 20px;
+    outline: none;
+    z-index: 20;
+    opacity: 0;
+    cursor: pointer;
+}
+
+/* El elemento visual del botón se ajusta a z-index: 10 */
+.tarjeta .cambio {
     position: absolute;
     width: 50px;
     height: 50px;
@@ -365,18 +376,10 @@ h1, h2, h3, h4, h5, h6, p {
     right: 20px;
     outline: none;
     z-index: 10;
-}
-
-.main .conocimientos .tarjeta input {
-    opacity: 0;
-    cursor: pointer;
-}
-
-.main .conocimientos .tarjeta .cambio {
     pointer-events: none;
     border-radius: 50%;
     color: #fff;
-    background: var(--color-secundario); /* Botón morado */
+    background: var(--color-secundario);
     text-align: center;
     line-height: 50px;
     font-size: 30px;
@@ -384,18 +387,17 @@ h1, h2, h3, h4, h5, h6, p {
     box-shadow: 0 0 10px var(--color-secundario);
 }
 
-.main .conocimientos .tarjeta input:checked ~ .black {
+.tarjeta input:checked ~ .black {
     box-shadow: 0 0 0 500px #0d0d0d;
     transform: rotate(-225deg);
 }
 
-/* Aquí cambiamos la clase .red (aunque se llame red en HTML) para que sea morada */
-.main .conocimientos .tarjeta input:checked ~ .red {
-    box-shadow: 0 0 0 500px var(--color-secundario); /* Fondo morado al abrir */
+.tarjeta input:checked ~ .red {
+    box-shadow: 0 0 0 500px var(--color-secundario);
     transform: rotate(225deg);
 }
 
-.main .conocimientos .tarjeta .img {
+.tarjeta .img {
     position: absolute;
     top: 0;
     left: 0;
@@ -404,16 +406,18 @@ h1, h2, h3, h4, h5, h6, p {
     display: flex;
     justify-content: center;
     align-items: center;
-    background: #1a1a1a; /* Fondo oscuro para la imagen */
+    background: #1a1a1a;
+    z-index: 5;
 }
 
-.main .conocimientos .tarjeta .img img {
-    width: 60%;
+.tarjeta .img img,
+.tarjeta .img i {
     transition: 0.5s;
     filter: drop-shadow(0 0 5px rgba(255,255,255,0.2));
 }
 
-.main .conocimientos .tarjeta .detalles {
+/* Se eleva el z-index a 15 para posicionar el texto sobre la sombra expansiva de .cambio */
+.tarjeta .detalles {
     position: absolute;
     top: 0;
     left: 0;
@@ -424,48 +428,179 @@ h1, h2, h3, h4, h5, h6, p {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    z-index: 11;
+    z-index: 15;
     pointer-events: none;
     opacity: 0;
     transition: 0.5s;
 }
 
-.main .conocimientos .tarjeta input:checked ~ .detalles {
+.tarjeta input:checked ~ .detalles {
     opacity: 1;
+    pointer-events: auto; 
     transition-delay: 0.3s;
 }
 
-.main .conocimientos .tarjeta .detalles h3 {
+.tarjeta .detalles h3 {
     color: #fff;
     margin-bottom: 1rem;
     font-size: 1.5rem;
     text-shadow: 0 2px 5px rgba(0,0,0,0.5);
 }
 
-.main .conocimientos .tarjeta .detalles p {
+.tarjeta .detalles p {
     color: #f0f0f0;
     text-align: center;
     line-height: 1.5;
     font-family: sans-serif;
+    margin-bottom: 1rem;
+}
+
+/* Estilo para las Barras Deslizadoras de Rango */
+.rango-contenedor {
+    width: 100%;
+    margin-top: 0.5rem;
+    text-align: center;
+}
+
+.rango-contenedor label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 0.3rem;
+    letter-spacing: 1px;
+}
+
+.rango-progreso {
+    width: 80% !important;
+    height: 6px !important;
+    position: static !important;
+    opacity: 1 !important;
+    cursor: default !important;
+    appearance: none;
+    background: #333;
+    border-radius: 5px;
+    outline: none;
+}
+
+.rango-progreso::-webkit-slider-thumb {
+    appearance: none;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--color-primario);
+    box-shadow: 0 0 8px var(--color-primario);
 }
 
 /* =========================================
-   FOOTER
+   6. CONTACTO
    ========================================= */
-.footer {
-    background: #050505;
-    color: #fff;
-    padding: 3rem 0 1rem 0;
-    border-top: 1px solid #333;
+.contacto-seccion {
+    padding: 5rem 0;
+    background: #0a0a0a;
+    color: var(--texto-blanco);
 }
 
-.footer .contenedor .redes-sociales {
+.grid-contacto {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 3rem;
+    align-items: center;
+}
+
+.formulario-contacto {
+    background: var(--bg-tarjeta);
+    padding: 2.5rem;
+    border-radius: 10px;
+    border: 1px solid #333;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.formulario-contacto .campo {
+    margin-bottom: 1.5rem;
     display: flex;
-    justify-content: center;
-    margin-bottom: 2rem;
+    flex-direction: column;
 }
 
-.footer .contenedor .redes-sociales .social {
+.formulario-contacto label {
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: var(--texto-blanco);
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+    padding: 0.8rem 1rem;
+    background: #121212;
+    border: 1px solid #333;
+    border-radius: 5px;
+    color: #fff;
+    font-family: sans-serif;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.formulario-contacto input:focus,
+.formulario-contacto textarea:focus {
+    border-color: var(--color-primario);
+    box-shadow: 0 0 10px rgba(176, 38, 255, 0.4);
+}
+
+.btn-enviar {
+    width: 100%;
+    padding: 1rem;
+    background: var(--color-secundario);
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 15px rgba(176, 38, 255, 0.4);
+}
+
+.btn-enviar:hover {
+    background: var(--color-primario);
+    transform: translateY(-2px);
+    box-shadow: 0 0 25px var(--color-primario);
+}
+
+.info-adicional-contacto {
+    padding: 1rem;
+}
+
+.info-adicional-contacto h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: var(--color-primario);
+}
+
+.info-adicional-contacto .texto-adicional {
+    color: var(--texto-gris);
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    font-family: sans-serif;
+}
+
+.contenedor-redes-contacto {
+    margin-top: 1.5rem;
+}
+
+/* =========================================
+   7. REDES SOCIALES Y FOOTER
+   ========================================= */
+.redes-sociales {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.redes-sociales .social {
     width: 60px;
     height: 60px;
     background: #1a1a1a;
@@ -481,7 +616,7 @@ h1, h2, h3, h4, h5, h6, p {
     border: 1px solid #333;
 }
 
-.footer .contenedor .redes-sociales .social:hover {
+.redes-sociales .social:hover {
     transform: scale(1.1) rotate(360deg);
     background: var(--color-primario);
     color: #fff;
@@ -489,18 +624,22 @@ h1, h2, h3, h4, h5, h6, p {
     border-color: var(--color-primario);
 }
 
-.footer p.autor {
-    background: #000;
-    color: #888;
-    padding: 1rem 0;
-    text-align: center;
-    font-size: 0.9rem;
-    letter-spacing: 1px;
+.footer {
+    background: #050505;
+    color: #fff;
+    padding: 2rem 0;
     border-top: 1px solid #222;
 }
 
+.footer p.autor {
+    color: #888;
+    text-align: center;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
 /* =========================================
-   MEDIA QUERIES
+   8. MEDIA QUERIES
    ========================================= */
 @media only screen and (min-width: 768px) {
     .header .contenedor-header .nombre {
@@ -522,8 +661,13 @@ h1, h2, h3, h4, h5, h6, p {
     .menu .contenedor-menu {
         margin-top: 1rem;
         gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
     }
     .header .contenedor-header .nombre {
         font-size: 2.5rem;
+    }
+    .grid-contacto {
+        grid-template-columns: 1fr;
     }
 }

@@ -1,10 +1,5 @@
 <!DOCTYPE html>
-<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
-<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
-<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
-<!--[if gt IE 8]><!-->
-<html class="no-js" lang="es">
-<!--<![endif]-->
+<html lang="es">
 
 <head>
     <meta charset="utf-8">
@@ -14,69 +9,68 @@
     <meta name="keywords" content="desarrollador web, django, python, canchasgo, arkit system, puquio">
     <meta name="author" content="Miguel Ángel">
 
-    <title>Miguel Ángel Paredes Flores| Desarrollador Web Junior</title>
+    <title>Miguel Ángel Paredes Flores | Desarrollador Web </title>
 
     <!-- ESTILOS EXTERNOS (CDNs) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" />
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.1/css/all.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
     <link href="https://fonts.googleapis.com/css?family=Indie+Flower&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css?family=Oswald:300,400,500,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 
-    <!-- TUS ESTILOS LOCALES (En carpeta static) -->
+    <!-- ESTILOS LOCALES -->
     <link rel="stylesheet" href="static/css/lightbox.min.css">
     <link rel="stylesheet" href="static/css/style.css">
 </head>
 
 <body>
-    <!--[if lt IE 7]>
-            <p class="browsehappy">Estás usando un navegador <strong>obsoleto</strong>. Por favor <a href="#">actualiza tu navegador</a> para mejorar tu experiencia.</p>
-        <![endif]-->
 
+    <!-- MENÚ DE NAVEGACIÓN -->
     <nav class="menu">
         <div class="foto">
-            <!-- Asegúrate de tener static/img/foto.jpg -->
-            <p><img src="static/img/foto.jpg" alt="Miguel Ángel" class="foto"></p>
+            <p><img src="static/img/foto.jpg" alt="Miguel Ángel" class="foto-perfil-cuadrada"></p>
         </div>
         <div class="contenedor contenedor-menu">
             <a href="#sobre-mi">Sobre mí</a>
+            <a href="#hobbies">Hobbies</a>
             <a href="#proyectos">Proyectos</a>
             <a href="#conocimientos">Habilidades</a>
             <a href="#contacto">Contacto</a>
         </div>
     </nav>
     
+    <!-- HEADER (PORTADA) -->
     <header class="header">
         <div class="contenedor contenedor-header">
             <div class="nombre">
                 <span class="fade-in">Miguel Ángel Paredes Flores</span>
             </div>
-            <!-- La clase 'profesion' será animada por baffle.js -->
-            <h2 class="profesion">Desarrollador Web Full Stack Junior</h2>
+            <h2 class="profesion">Desarrollador Web Backend</h2>
         </div>
     </header>
 
     <main class="main">
-        <section class="sobre-mi">
+
+        <!-- SECCIÓN: SOBRE MÍ -->
+        <section class="sobre-mi" id="sobre-mi">
             <div class="contenedor contenedor-sobre-mi">
-                <h2 class="titulo" id="sobre-mi">Sobre mí</h2>
-                <div class="texto">
+                <h2 class="titulo">Sobre mí</h2>
+                
+                <div class="texto" data-aos="fade-up">
                     <p class="direccion"><span class="dir">C: portafolio/miguel-angel</span></p>
                     <p class="descripcion">
                         $
                         <span id="tagline">
                             Hola, bienvenido: <br><br>
 
-                            Soy Miguel Ángel, estudiante de la carrera de Computación e Informática en el 
-                            <strong>Instituto Tecnológico Jose Maria Arguedas – Puquio</strong>. <br><br>
+                            Soy Miguel Ángel Paredes Flores, estudiante de Arquitectura de Plataformas y Servicios de Tecnología de la Información en el 
+                            <strong>I.E.S.T.P. Jose Maria Arguedas – Puquio (Ayacucho, Perú)</strong>. <br><br>
                             
-                            Actualmente estoy descubriendo el mundo del desarrollo web. Mi enfoque es aprender haciendo: 
-                            gracias a la creación de <strong>CanchasGo</strong> y <strong>Arkit System</strong>, he podido experimentar 
-                            de primera mano cómo conectar una base de datos con una interfaz amigable. <br><br>
+                            Me apasiona el desarrollo de software y la resolución de problemas lógicos. Con experiencia práctica construyendo plataformas como <strong>CanchasGo</strong> y sistemas de punto de venta como <strong>Arkit System</strong>, he aprendido a estructurar bases de datos y acoplarlas con interfaces de usuario intuitivas. <br><br>
 
-                            Soy un desarrollador Junior apasionado por entender la lógica detrás de Python y Django. 
-                            Busco mi primera oportunidad profesional para aportar mi energía, seguir aprendiendo de mis compañeros 
-                            y perfeccionar el uso de tecnologías como Linux y Docker.
+                            Especializándome en la lógica detrás de Python y Django, busco integrarme a proyectos desafiantes donde pueda aportar mis conocimientos técnicos, colaborar con el equipo y consolidar el uso de contenedores e infraestructura moderna.<br><br>
+
+                            <strong>Ubicación:</strong> Puquio, Perú | <strong>Contacto:</strong> mafparedes@hotmail.com | <strong>Idioma:</strong> Español (Perú)
                             <br><br>
                             <del></del></span><del id="pow-trigger"></del>
                     </p>
@@ -84,13 +78,100 @@
             </div>
         </section>
 
+        <!-- SECCIÓN DE HOBBIES -->
+        <section class="hobbies" id="hobbies">
+            <h2 class="titulo">Pasatiempos e Intereses</h2>
+            <div class="contenedor">
+                <div class="contenedor-conocimientos">
+                    
+                    <!-- HOBBY 1: SAXOFONISTA saxophone -->
+                    <div class="tarjeta" data-aos="zoom-in" >
+                        <input type="checkbox" name="">
+                        <div class="cambio red">+</div>
+                        <div class="img">
+                            <i class="fa-solid fa-music" style="font-size: 5rem; color: var(--color-primario);"></i>
+                        </div>
+                        <div class="detalles">
+                            <h3>SAXOFONISTA</h3>
+                            <p>Tocar estos instrumentos me ha enseñado sobre disciplina, control del aire y ensamble grupal. Disfruto mucho interpretar las líneas armónicas y graves de los vientos.</p>
+                        </div>
+                    </div>
+
+                    <!-- HOBBY 2: TRANSCRIPCIÓN DE PARTITURAS -->
+                    <div class="tarjeta" data-aos="zoom-in" data-aos-delay="100">
+                        <input type="checkbox" name="">
+                        <div class="cambio black">+</div>
+                        <div class="img">
+                            <i class="fa-solid fa-pen-fancy" style="font-size: 5rem; color: var(--texto-blanco);"></i>
+                        </div>
+                        <div class="detalles">
+                            <h3>Transcripción Musical</h3>
+                            <p>Transcribo arreglos de manera precisa a formato digital. Es un ejercicio de análisis acústico y paciencia para ordenar la notación clásica.</p>
+                        </div>
+                    </div>
+
+                    <!-- HOBBY 3: LECTURA DE MANHWAS -->
+                    <div class="tarjeta" data-aos="zoom-in" data-aos-delay="150">
+                        <input type="checkbox" name="">
+                        <div class="cambio red">+</div>
+                        <div class="img">
+                            <i class="fa-solid fa-book-open" style="font-size: 5rem; color: var(--color-primario);"></i>
+                        </div>
+                        <div class="detalles">
+                            <h3>Lectura</h3>
+                            <p>Me interesa la narrativa y el dinamismo visual de las viñetas digitales coreanas, apreciando el flujo continuo de su composición de color y diseño de guiones.</p>
+                        </div>
+                    </div>
+
+                    <!-- HOBBY 4: ANIME -->
+                    <div class="tarjeta" data-aos="zoom-in" data-aos-delay="200">
+                        <input type="checkbox" name="">
+                        <div class="cambio black">+</div>
+                        <div class="img">
+                            <i class="fa-solid fa-tv" style="font-size: 5rem; color: var(--texto-blanco);"></i>
+                        </div>
+                        <div class="detalles">
+                            <h3>Animación Japonesa</h3>
+                            <p>Sigo diferentes producciones prestando atención al diseño artístico, el ritmo narrativo y la integración de las bandas sonoras (OST) en la animación.</p>
+                        </div>
+                    </div>
+
+                    <!-- HOBBY 5: MUSICA -->
+                    <div class="tarjeta" data-aos="zoom-in" data-aos-delay="250">
+                        <input type="checkbox" name="">
+                        <div class="cambio red">+</div>
+                        <div class="img">
+                            <i class="fa-solid fa-compact-disc" style="font-size: 5rem; color: var(--color-primario);"></i>
+                        </div>
+                        <div class="detalles">
+                            <h3>Musica</h3>
+                            <p>Tengo gustos muy amplios: desde música clásica para concentrarme al programar, hasta rock de las décadas de los 70, 80 y 90 por su fuerza instrumental.</p>
+                        </div>
+                    </div>
+
+                    <!-- HOBBY 6: PROGRAMAR -->
+                    <div class="tarjeta" data-aos="zoom-in" data-aos-delay="300">
+                        <input type="checkbox" name="">
+                        <div class="cambio black">+</div>
+                        <div class="img">
+                            <i class="fa-solid fa-code" style="font-size: 5rem; color: var(--texto-blanco);"></i>
+                        </div>
+                        <div class="detalles">
+                            <h3>Programación Libre</h3>
+                            <p>Escribir código también es un pasatiempo para mí. Disfruto de automatizar procesos o probar librerías nuevas que despierten mi curiosidad técnica.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- SECCIÓN DE PROYECTOS -->
-        <section class="proyectos">
-            <h2 class="titulo" id="proyectos">Proyectos Destacados</h2>
+        <section class="proyectos" id="proyectos">
+            <h2 class="titulo">Proyectos Destacados</h2>
             <div class="contenedor contenedor-proyectos">
                 
                 <!-- PROYECTO 1: CANCHASGO -->
-                <div class="proyecto">
+                <div class="proyecto" data-aos="fade-up">
                     <div class="foto">
                         <a href="https://github.com/mafparedes/canchasgo_projectmi" target="_blank">
                             <img src="static/img/proyectos/canchasgo.jpg" alt="CanchasGo Project">
@@ -99,7 +180,7 @@
                     <div class="info">
                         <h4>CanchasGo</h4>
                         <p class="descripcion-proyecto">
-                            Plataforma web integral para la gestión y reserva de espacios deportivos. Permite a los usuarios verificar disponibilidad en tiempo real y a los administradores gestionar horarios y tarifas.
+                            Plataforma web para la gestión y reserva de espacios deportivos. Evita la duplicación de citas verificando la disponibilidad en tiempo real con la base de datos.
                         </p>
                         <h5>Tecnologías:</h5>
                         <p>
@@ -112,7 +193,7 @@
                 </div>
 
                 <!-- PROYECTO 2: ARKIT SYSTEM -->
-                <div class="proyecto">
+                <div class="proyecto" data-aos="fade-up" data-aos-delay="150">
                     <div class="foto">
                         <a href="https://github.com/mafparedes/InventarioPOS" target="_blank">
                             <img src="static/img/proyectos/arkit.jpg" alt="Arkit System POS">
@@ -121,7 +202,7 @@
                     <div class="info">
                         <h4>Arkit System (POS)</h4>
                         <p class="descripcion-proyecto">
-                            Sistema de Punto de Venta (Point of Sale) robusto diseñado para el control de inventarios, facturación y reportes de ventas. Optimizado para el manejo eficiente de datos transaccionales.
+                            Sistema de Punto de Venta diseñado para control de inventarios, transacciones de caja y reportes de ventas mensuales. Optimizado para entornos aislados.
                         </p>
                         <h5>Tecnologías:</h5>
                         <p>
@@ -135,65 +216,99 @@
             </div>
         </section>
 
-        <div class="conocimientos">
-            <h2 class="titulo" id="conocimientos">Habilidades tecnológicas</h2>
+        <!-- SECCIÓN DE HABILIDADES -->
+        <section class="conocimientos" id="conocimientos">
+            <h2 class="titulo">Habilidades tecnológicas</h2>
             <div class="contenedor">
                 <div class="contenedor-conocimientos">
                     
                     <!-- HTML -->
-                    <div class="tarjeta">
+                    <div class="tarjeta" data-aos="zoom-in">
                         <input type="checkbox" name="">
                         <div class="cambio red">+</div>
                         <div class="img">
-                            <img src="static/img/habilidades/html.jpg" alt="HTML">
+                            <img src="static/img/habilidades/html.jpg" alt="HTML" onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg'">
                         </div>
                         <div class="detalles">
-                            <h3>HTML </h3>
-                            <p>Utilizado para estructurar semánticamente las plantillas (Templates) en Django, asegurando que sistemas como <strong>CanchasGo</strong> sean accesibles y organizados.</p>
+                            <h3>HTML</h3>
+                            <p>Estructuración de maquetas web semánticas, priorizando una disposición jerárquica clara para el navegador y el SEO básico.</p>
+                            <div class="rango-contenedor">
+                                <label>Dominio: 85%</label>
+                                <input type="range" min="0" max="100" value="85" disabled class="rango-progreso">
+                            </div>
                         </div>
                     </div>
 
                     <!-- CSS -->
-                    <div class="tarjeta">
+                    <div class="tarjeta" data-aos="zoom-in" data-aos-delay="100">
                         <input type="checkbox" name="">
                         <div class="cambio black">+</div>
                         <div class="img">
-                            <img src="static/img/habilidades/css.jpg" alt="CSS">
+                            <img src="static/img/habilidades/css.jpg" alt="CSS" onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg'">
                         </div>
                         <div class="detalles">
                             <h3>CSS</h3>
-                            <p>Implementado para el diseño responsivo de los paneles administrativos en <strong>Arkit System</strong>, garantizando una buena experiencia visual en diferentes dispositivos.</p>
+                            <p>Creación de interfaces responsivas y adaptables mediante Flexbox, CSS Grid y variables nativas para estilos escalables.</p>
+                            <div class="rango-contenedor">
+                                <label>Dominio: 80%</label>
+                                <input type="range" min="0" max="100" value="80" disabled class="rango-progreso">
+                            </div>
                         </div>
                     </div>
 
                     <!-- JS -->
-                    <div class="tarjeta">
+                    <div class="tarjeta" data-aos="zoom-in" data-aos-delay="200">
                         <input type="checkbox" name="">
                         <div class="cambio red">+</div>
                         <div class="img">
-                            <img src="static/img/habilidades/js.jpg" alt="JS">
+                            <img src="static/img/habilidades/js.jpg" alt="JS" onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/9/99/Unofficial_JavaScript_logo_2.svg'">
                         </div>
                         <div class="detalles">
                             <h3>JavaScript</h3>
-                            <p>Aplicado para la interactividad del lado del cliente, como validaciones de formularios en tiempo real y modales dinámicos en el sistema de reservas.</p>
+                            <p>Manipulación dinámica del DOM, validaciones del lado del cliente y consumo asíncrono de APIs mediante Fetch.</p>
+                            <div class="rango-contenedor">
+                                <label>Dominio: 75%</label>
+                                <input type="range" min="0" max="100" value="75" disabled class="rango-progreso">
+                            </div>
                         </div>
                     </div>
 
-                    <!-- PYTHON & DJANGO -->
-                    <div class="tarjeta">
+                    <!-- PYTHON -->
+                    <div class="tarjeta" data-aos="zoom-in" data-aos-delay="300">
                         <input type="checkbox" name="">
                         <div class="cambio black">+</div>
                         <div class="img">
                             <img src="static/img/habilidades/python.png" alt="Python" onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg'">
                         </div>
                         <div class="detalles">
-                            <h3>Python & Django</h3>
-                            <p>El núcleo de mis desarrollos. Uso Django para la lógica de negocio (Vistas, Modelos, ORM) tanto en el sistema de reservas como en el control de inventarios POS.</p>
+                            <h3>Python</h3>
+                            <p>Uso de scripts para automatización, lógica estructurada, análisis de datos y procesamiento de lógica de negocio.</p>
+                            <div class="rango-contenedor">
+                                <label>Dominio: 80%</label>
+                                <input type="range" min="0" max="100" value="80" disabled class="rango-progreso">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DJANGO -->
+                    <div class="tarjeta" data-aos="zoom-in" data-aos-delay="350">
+                        <input type="checkbox" name="">
+                        <div class="cambio red">+</div>
+                        <div class="img">
+                            <i class="fa-solid fa-fire" style="font-size: 5rem; color: #092E20;"></i>
+                        </div>
+                        <div class="detalles">
+                            <h3>Django</h3>
+                            <p>Desarrollo backend rápido y seguro con su ORM para bases de datos relacionales, vistas genéricas y paneles de administración.</p>
+                            <div class="rango-contenedor">
+                                <label>Dominio: 80%</label>
+                                <input type="range" min="0" max="100" value="80" disabled class="rango-progreso">
+                            </div>
                         </div>
                     </div>
 
                     <!-- MYSQL -->
-                    <div class="tarjeta">
+                    <div class="tarjeta" data-aos="zoom-in" data-aos-delay="400">
                         <input type="checkbox" name="">
                         <div class="cambio red">+</div>
                         <div class="img">
@@ -201,12 +316,33 @@
                         </div>
                         <div class="detalles">
                             <h3>MySQL</h3>
-                            <p>Gestión de bases de datos relacionales complejas. Diseño de tablas normalizadas para manejar transacciones de ventas y horarios de reservas eficientemente.</p>
+                            <p>Diseño y modelado de bases de datos relacionales, normalización, relaciones eficientes y consultas mediante SQL clásico.</p>
+                            <div class="rango-contenedor">
+                                <label>Dominio: 75%</label>
+                                <input type="range" min="0" max="100" value="75" disabled class="rango-progreso">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FINALE -->
+                    <div class="tarjeta" data-aos="zoom-in" data-aos-delay="450">
+                        <input type="checkbox" name="">
+                        <div class="cambio black">+</div>
+                        <div class="img">
+                            <i class="fa-solid fa-music" style="font-size: 5rem; color: #00A2E8;"></i>
+                        </div>
+                        <div class="detalles">
+                            <h3>Finale</h3>
+                            <p>Software profesional para la escritura de partituras. Lo domino para componer, transportar tonos y compaginar ensambles complejos.</p>
+                            <div class="rango-contenedor">
+                                <label>Dominio: 80%</label>
+                                <input type="range" min="0" max="100" value="80" disabled class="rango-progreso">
+                            </div>
                         </div>
                     </div>
 
                     <!-- DOCKER -->
-                    <div class="tarjeta">
+                    <div class="tarjeta" data-aos="zoom-in" data-aos-delay="500">
                         <input type="checkbox" name="">
                         <div class="cambio black">+</div>
                         <div class="img">
@@ -214,35 +350,154 @@
                         </div>
                         <div class="detalles">
                             <h3>Docker</h3>
-                            <p>Implementación de contenedores para aislar los entornos de desarrollo de <strong>Arkit System</strong>, facilitando el despliegue y evitando conflictos de dependencias.</p>
+                            <p>Creación de contenedores y archivos Compose para aislar bases de datos y backends en entornos de desarrollo reproducibles.</p>
+                            <div class="rango-contenedor">
+                                <label>Dominio: 65%</label>
+                                <input type="range" min="0" max="100" value="65" disabled class="rango-progreso">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- GITBASH -->
+                    <div class="tarjeta" data-aos="zoom-in" data-aos-delay="550">
+                        <input type="checkbox" name="">
+                        <div class="cambio red">+</div>
+                        <div class="img">
+                            <i class="fa-solid fa-terminal" style="font-size: 5rem; color: #F05032;"></i>
+                        </div>
+                        <div class="detalles">
+                            <h3>GitBash</h3>
+                            <p>Control de versiones con Git por consola. Gestión diaria de ramas, commits ordenados y flujos para compartir código en GitHub.</p>
+                            <div class="rango-contenedor">
+                                <label>Dominio: 80%</label>
+                                <input type="range" min="0" max="100" value="80" disabled class="rango-progreso">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- VIRTUALBOX -->
+                    <div class="tarjeta" data-aos="zoom-in" data-aos-delay="600">
+                        <input type="checkbox" name="">
+                        <div class="cambio black">+</div>
+                        <div class="img">
+                            <i class="fa-solid fa-server" style="font-size: 5rem; color: #1885CD;"></i>
+                        </div>
+                        <div class="detalles">
+                            <h3>VirtualBox</h3>
+                            <p>Instalación y configuración de máquinas virtuales para simular servidores y probar despliegues locales sobre diversos sistemas operativos.</p>
+                            <div class="rango-contenedor">
+                                <label>Dominio: 70%</label>
+                                <input type="range" min="0" max="100" value="70" disabled class="rango-progreso">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ANDROID STUDIO -->
+                    <div class="tarjeta" data-aos="zoom-in" data-aos-delay="650">
+                        <input type="checkbox" name="">
+                        <div class="cambio red">+</div>
+                        <div class="img">
+                            <i class="fa-brands fa-android" style="font-size: 5rem; color: #3DDC84;"></i>
+                        </div>
+                        <div class="detalles">
+                            <h3>Android Studio</h3>
+                            <p>Uso básico para el diseño de interfaces móviles con XML y configuración de vistas en emuladores de prueba de Android.</p>
+                            <div class="rango-contenedor">
+                                <label>Dominio: 60%</label>
+                                <input type="range" min="0" max="100" value="60" disabled class="rango-progreso">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CORELDRAW -->
+                    <div class="tarjeta" data-aos="zoom-in" data-aos-delay="700">
+                        <input type="checkbox" name="">
+                        <div class="cambio black">+</div>
+                        <div class="img">
+                            <i class="fa-solid fa-palette" style="font-size: 5rem; color: #2CB34A;"></i>
+                        </div>
+                        <div class="detalles">
+                            <h3>CorelDraw</h3>
+                            <p>Edición vectorial rápida y maquetación gráfica para dar soporte de diseño a logotipos e imágenes en proyectos web.</p>
+                            <div class="rango-contenedor">
+                                <label>Dominio: 70%</label>
+                                <input type="range" min="0" max="100" value="70" disabled class="rango-progreso">
+                            </div>
                         </div>
                     </div>
 
                 </div>
             </div>
-        </div>
+        </section>
+
+        <!-- SECCIÓN DE CONTACTO -->
+        <section class="contacto-seccion" id="contacto">
+            <h2 class="titulo">Contacto</h2>
+            <div class="contenedor">
+                <div class="grid-contacto">
+                    
+                    <!-- Formulario de Contacto -->
+                    <form action="https://formsubmit.co/miguelangelpf737@gmail.com" method="POST" class="formulario-contacto" data-aos="fade-right">
+                        <input type="hidden" name="_next" value="https://mafparedes.github.io/">
+                        <input type="hidden" name="_captcha" value="false">
+                        
+                        <div class="campo">
+                            <label for="nombre">Nombre Completo</label>
+                            <input type="text" name="nombre" id="nombre" required placeholder="Ingresa tu nombre">
+                        </div>
+                        
+                        <div class="campo">
+                            <label for="correo">Correo Electrónico</label>
+                            <input type="email" name="email" id="correo" required placeholder="correo@ejemplo.com">
+                        </div>
+                        
+                        <div class="campo">
+                            <label for="asunto">Asunto</label>
+                            <input type="text" name="asunto" id="asunto" required placeholder="Motivo del mensaje">
+                        </div>
+                        
+                        <div class="campo">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea name="mensaje" id="mensaje" rows="5" required placeholder="Escribe aquí tu mensaje..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+                    </form>
+
+                    <!-- Redes de contacto directas -->
+                    <div class="info-adicional-contacto" data-aos="fade-left">
+                        <h3>Vías de Comunicación</h3>
+                        <p class="texto-adicional">Puedes escribirme directamente a través de mi formulario o comunicarte de manera directa usando mis accesos directos:</p>
+                        
+                        <div class="contenedor-redes-contacto">
+                            <div class="redes-sociales">
+                                <a href="https://wa.me/51929367467?text=Hola%20Miguel,%20vi%20tu%20portafolio%20y%20me%20gustaría%20contactarte." target="_blank" class="social whatsapp" title="WhatsApp">
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                </a>
+
+                                <a href="https://github.com/mafparedes" target="_blank" class="social github" title="GitHub">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
 
     </main>
 
+    <!-- FOOTER -->
     <footer class="footer">
-        <div class="contenedor">
-            <div class="redes-sociales" id="contacto">
-                <!-- SOLO GITHUB -->
-                <a href="https://github.com/mafparedes" target="_blank" class="social github" title="GitHub">
-                    <i class="fab fa-github"></i>
-                </a>
-            </div>
-        </div>
-        <p class="autor">Miguel Ángel - 2025</p>
+        <p class="autor">© 2026 Miguel Ángel - Todos los derechos reservados.</p>
         <span><i class="boton-arriba fa fa-chevron-up" id="boton-arriba" aria-hidden="true"></i></span>
     </footer>
 
     <!-- SCRIPTS -->
-    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+    <script src="static/js/jquery.min.js"></script>
     <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/baffle@0.3.6/dist/baffle.min.js"></script>
-    
-    <!-- TUS SCRIPTS LOCALES (En carpeta static) -->
+    <script src="static/js/baffle.min.js"></script>
     <script src="static/js/lightbox-plus-jquery.min.js"></script>
     <script src="static/js/t.min.js"></script>
     <script src="static/js/main.js"></script>
